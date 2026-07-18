@@ -1,0 +1,28 @@
+# ============================================================================
+# Agent-demo 依赖清单
+# 安装: pip install -r requirements.txt
+# ============================================================================
+
+# 核心框架
+langchain
+langchain-core
+langgraph
+
+# 模型 Provider (按需安装)
+langchain-openai
+langchain-deepseek
+langchain-anthropic
+
+# 环境与工具
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+tenacity>=8.0.0
+
+# ============================================================================
+# 可选: PostgreSQL 持久化存储 (用于 production)
+# ============================================================================
+# pip install langgraph-checkpoint-postgres langgraph-store-postgres psycopg[binary]
+#
+# langgraph-checkpoint-postgres  — PostgresSaver (短期记忆持久化)
+# langgraph-store-postgres       — PostgresStore (长期记忆持久化)
+# psycopg[binary]                — PostgreSQL 驱动
